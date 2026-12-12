@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chevrolet avtomobillari katalogi — sedan, SUV, oilaviy va tijorat avtomobillari.">
+  <title>CHEVROLET — Avtomobillar katalogi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Asosiy navigatsiya">
+      <a class="brand" href="#top" aria-label="Chevrolet bosh sahifa"><span class="bowtie">◆</span> CHEVROLET</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">Bosh sahifa</a></li>
+        <li><a href="#models">Modellar</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#services">Xizmatlar</a></li>
+        <li><a class="nav-button" href="#contact">Bog‘lanish <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> ISHONCH. QULAYLIK. HARAKAT.</p>
+        <h1>Har bir yo‘lga<br><em>o‘z Chevrolet’ingiz.</em></h1>
+        <p class="hero-text">Shahar uchun ixcham avtomobildan tortib, katta oilaviy SUV’larga qadar — Chevrolet olamini bir joyda kashf eting.</p>
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="#models">Modellarni ko‘rish <span>↘</span></a>
+          <a class="hero-link" href="#about">Brend haqida <span>→</span></a>
+        </div>
+        <div class="hero-meta"><span>CHEVROLET COLLECTION</span><span>01 — 2026</span></div>
+      </div>
+      <div class="hero-car-shape" aria-hidden="true"><span>CHEVROLET</span></div>
+    </section>
+
+    <section class="models section" id="models">
+      <div class="container">
+        <div class="section-top">
+          <div><p class="eyebrow dark">01 / AVTOMOBILLAR</p><h2>O‘zingizga mos<br><em>modelni tanlang.</em></h2></div>
+          <p class="section-description">Chevrolet’ning turli toifadagi avtomobillari bilan tanishing. Kategoriya bo‘yicha saralashingiz mumkin.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Avtomobil turini tanlash">
+          <button class="filter active" data-filter="all">Barchasi</button>
+          <button class="filter" data-filter="sedan">Sedan</button>
+          <button class="filter" data-filter="suv">SUV / Krossover</button>
+          <button class="filter" data-filter="compact">Ixcham</button>
+          <button class="filter" data-filter="commercial">Tijorat</button>
+        </div>
+        <div class="car-grid" id="carGrid">
+          <article class="car-card" data-category="sedan"><div class="car-visual cobalt"><span class="car-tag">SEDAN</span><img class="car-photo" src="https://frankfurt.apollo.olxcdn.com/v1/files/2midnwdv6iag2-UZ/image%3Bs%3D750x1000" alt="Chevrolet Cobalt avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">01</span></div><div class="car-info"><div><h3>Cobalt</h3><p>Amaliy va ishonchli sedan</p></div><a href="#contact" aria-label="Cobalt haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="sedan"><div class="car-visual onix"><span class="car-tag">SEDAN</span><img class="car-photo" src="https://www.chevrolet.com.ec/bypass/gmccontenthub/chevrolet/gm-co/colorizer_onix_sedan/images/colorizer/2022-colorizer-onix-turbo-sedan-azul-metalico-1.png" alt="Chevrolet Onix avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">02</span></div><div class="car-info"><div><h3>Onix</h3><p>Zamonaviy shahar sedani</p></div><a href="#contact" aria-label="Onix haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="sedan"><div class="car-visual malibu"><span class="car-tag">SEDAN</span><img class="car-photo" src="https://www.spot.uz/media/img/2021/05/zMa3tf16215771061442_b.jpg" alt="Chevrolet Malibu avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">03</span></div><div class="car-info"><div><h3>Malibu</h3><p>Qulaylik va nafis dizayn</p></div><a href="#contact" aria-label="Malibu haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="suv"><div class="car-visual tracker"><span class="car-tag">SUV</span><img class="car-photo" src="https://images.autoboom.co.il/54OOQoBapeHG_-fGLpdU46bIRAG2T56Y_azdxwaM2fo/fit/1800/1800/sm/0/Z3M6Ly9hdXRvYm9vbS1pbWFnZXMvMDAwLzAwMC8xMjkvMTI5MDgwLmpwZw.jpg" alt="Chevrolet Tracker avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">04</span></div><div class="car-info"><div><h3>Tracker</h3><p>Har kunlik faol hayot uchun</p></div><a href="#contact" aria-label="Tracker haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="suv"><div class="car-visual equinox"><span class="car-tag">SUV</span><img class="car-photo" src="https://quto.ru/service-imgs/63/5b/8a/40/635b8a401170d.jpeg" alt="Chevrolet Equinox avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">05</span></div><div class="car-info"><div><h3>Equinox</h3><p>Keng va qulay krossover</p></div><a href="#contact" aria-label="Equinox haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="suv"><div class="car-visual traverse"><span class="car-tag">SUV</span><img class="car-photo" src="https://stat.ameba.jp/user_images/20200316/11/tksnt283/95/c3/j/o1920128114728840504.jpg?caw=800" alt="Chevrolet Traverse avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">06</span></div><div class="car-info"><div><h3>Traverse</h3><p>Katta oilalar uchun kenglik</p></div><a href="#contact" aria-label="Traverse haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="suv"><div class="car-visual tahoe"><span class="car-tag">FULL-SIZE SUV</span><img class="car-photo" src="https://i.blogs.es/e533c4/chevrolet-tahoe-2021-precio-mexico_2/840_560.jpg" alt="Chevrolet Tahoe avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">07</span></div><div class="car-info"><div><h3>Tahoe</h3><p>Quvvatli va salobatli SUV</p></div><a href="#contact" aria-label="Tahoe haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="compact"><div class="car-visual spark"><span class="car-tag">IXCHAM</span><img class="car-photo" src="https://chevrolet.autoua.net/media/catalog/7/9/p1764479-1627045649.jpg" alt="Chevrolet Spark avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">08</span></div><div class="car-info"><div><h3>Spark</h3><p>Shahar ko‘chalari uchun ixcham</p></div><a href="#contact" aria-label="Spark haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="compact"><div class="car-visual matiz"><span class="car-tag">IXCHAM</span><img class="car-photo" src="https://avatars.mds.yandex.net/get-verba/937147/2a00000162764b03e549f4f3b9cf00e889ae/cattouchret" alt="Chevrolet Matiz avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">09</span></div><div class="car-info"><div><h3>Matiz</h3><p>Ixcham va tejamkor klassika</p></div><a href="#contact" aria-label="Matiz haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="sedan"><div class="car-visual gentra"><span class="car-tag">SEDAN</span><img class="car-photo" src="https://frankfurt.apollo.olxcdn.com/v1/files/hc4nhlokb5pk1-UZ/image%3Bs%3D750x1000" alt="Chevrolet Gentra avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">10</span></div><div class="car-info"><div><h3>Lacetti / Gentra</h3><p>Ommabop va qulay sedan</p></div><a href="#contact" aria-label="Lacetti Gentra haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="commercial"><div class="car-visual damas"><span class="car-tag">TIJORAT</span><img class="car-photo" src="https://kluz-photos.kcdn.online/official-dealers/1754232920688f78583ebc84.45685245-656x416.jpg" alt="Chevrolet Damas avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">11</span></div><div class="car-info"><div><h3>Damas</h3><p>Kundalik ishlar uchun yordamchi</p></div><a href="#contact" aria-label="Damas haqida so‘rash">↗</a></div></article>
+          <article class="car-card" data-category="commercial"><div class="car-visual labo"><span class="car-tag">TIJORAT</span><img class="car-photo" src="https://uzautomotors.com/images/uploads/80809e142bace3bfa8cb0d52e43ee0ca.jpg" alt="Chevrolet Labo avtomobili" loading="lazy" referrerpolicy="no-referrer"><span class="car-number">12</span></div><div class="car-info"><div><h3>Labo</h3><p>Yuk tashish uchun ixcham yechim</p></div><a href="#contact" aria-label="Labo haqida so‘rash">↗</a></div></article>
+        </div>
+        <p class="catalog-note">Eslatma: bu katalogda O‘zbekistonda tanilgan Chevrolet modellari va ayrim xalqaro modellar jamlangan. Modellar mavjudligi, komplektatsiyasi va ishlab chiqarilishi bozorga hamda yilga qarab farq qiladi.</p>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div><p class="eyebrow dark">02 / BREND HAQIDA</p><h2>Bir asrdan ortiq<br><em>avtomobil tarixi.</em></h2></div>
+        <div class="about-copy"><p>Chevrolet — turli ehtiyoj va hayot tarzlariga mos avtomobillar yaratib kelayotgan taniqli avtomobil brendi. Uning model qatorida sedanlar, krossoverlar, katta SUV’lar va tijorat avtomobillari mavjud.</p><p>Ushbu sahifa Chevrolet modellari bilan tanishish uchun tayyorlangan mustaqil namoyish katalogidir.</p><a class="inline-link" href="#models">Katalogga qaytish <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <p class="eyebrow dark">03 / QO‘SHIMCHA MA’LUMOT</p>
+        <div class="section-top service-heading"><h2>Avtomobil tanlashda<br><em>nimalarga qarash kerak?</em></h2><p class="section-description">Sizga mos avtomobilni tanlashda kundalik ehtiyojlaringizni hisobga oling.</p></div>
+        <div class="service-grid">
+          <article><span>01</span><h3>Foydalanish maqsadi</h3><p>Shahar, uzoq safar, oila yoki ish uchun kerakligini aniqlang.</p></article>
+          <article><span>02</span><h3>Qulaylik va sig‘im</h3><p>Yo‘lovchilar soni, bagaj hajmi va salon qulayligini solishtiring.</p></article>
+          <article><span>03</span><h3>Texnik xarajatlar</h3><p>Yoqilg‘i sarfi, servis va ehtiyot qismlar xarajatlarini o‘rganing.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-wrap">
+        <div><p class="eyebrow">04 / ALOQA</p><h2>O‘zingizga mos<br><em>Chevrolet’ni toping.</em></h2><p class="contact-text">Savolingiz yoki taklifingiz bormi? Quyidagi forma orqali bizga murojaat qoldiring.</p></div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Ismingiz</label><input id="name" name="name" type="text" placeholder="Ismingizni kiriting" required>
+          <label for="email">Elektron pochta</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <label for="model">Qiziqqan modelingiz</label><select id="model" name="model"><option value="">Modelni tanlang</option><option>Cobalt</option><option>Onix</option><option>Malibu</option><option>Tracker</option><option>Equinox</option><option>Traverse</option><option>Tahoe</option><option>Spark</option><option>Matiz</option><option>Lacetti / Gentra</option><option>Damas</option><option>Labo</option><option>Boshqa</option></select>
+          <button class="btn btn-yellow form-submit" type="submit">So‘rov yuborish <span>↗</span></button>
+          <p class="form-message" id="formMessage" aria-live="polite">Forma namoyish uchun. Xabar serverga yuborilmaydi.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#top"><span class="bowtie">◆</span> CHEVROLET</a><p>© <span id="year"></span> Chevrolet katalogi. Mustaqil demo loyiha.</p><a href="#top">Yuqoriga ↑</a></div></footer>
+  <button class="to-top" id="toTop" aria-label="Sahifa boshiga qaytish">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
